@@ -43,11 +43,20 @@ const (
 	// ModelGLM53Flash is the 1M-context vision-capable flash model.
 	ModelGLM53Flash = "zai-org/glm-5.3-flash-uncensored"
 
-	// ModelDeepSeekV41Flash is the 1M-context low-cost flash + vision model.
+	// ModelDeepSeekV41Flash is the 1M-context DeepSeek V4.1 Flash 1214 model ($0.24/$0.90).
 	ModelDeepSeekV41Flash = "deepseek/deepseek-v4.1-flash-uncensored"
+
+	// ModelDeepSeekV41Flash1214 is the explicit 1214 alias for DeepSeek V4.1 Flash.
+	ModelDeepSeekV41Flash1214 = "deepseek/deepseek-v4.1-flash-1214-uncensored"
 
 	// ModelDeepSeekV41FlashFast is the turbo throughput 1M-context flash model.
 	ModelDeepSeekV41FlashFast = "deepseek/deepseek-v4.1-flash-uncensored-fast"
+
+	// ModelDeepSeekV41Flash1017EXL3 is the dedicated 1M-context 1017 EXL3 2.5bpw build.
+	ModelDeepSeekV41Flash1017EXL3 = "bf16/deepseek-v4.1-flash-1017-exl3-2.5bpw"
+
+	// ModelQwen435B is the ultra-low-cost 1M-context vision & subagent MoE model.
+	ModelQwen435B = "qwen/qwen4-35b-a3b-uncensored"
 
 	// ModelKimiK31Pro is the 2.8T-parameter 1M-context reasoning & vision model.
 	ModelKimiK31Pro = "moonshotai/kimi-k3.1-pro-uncensored"
