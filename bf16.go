@@ -49,11 +49,14 @@ const (
 	// ModelDeepSeekV41Flash1214 is the explicit 1214 alias for DeepSeek V4.1 Flash.
 	ModelDeepSeekV41Flash1214 = "deepseek/deepseek-v4.1-flash-1214-uncensored"
 
-	// ModelDeepSeekV41FlashFast is the turbo throughput 1M-context flash model.
+	// ModelDeepSeekV41FlashFast is the 1214 Fast (~200+ tok/s / ~3x faster decode) 1M-context flash model.
 	ModelDeepSeekV41FlashFast = "deepseek/deepseek-v4.1-flash-uncensored-fast"
 
-	// ModelDeepSeekV41Flash1017EXL3 is the dedicated 1M-context 1017 EXL3 2.5bpw build.
-	ModelDeepSeekV41Flash1017EXL3 = "bf16/deepseek-v4.1-flash-1017-exl3-2.5bpw"
+	// ModelDeepSeekV41Flash1214Fast is the explicit 1214 Fast alias.
+	ModelDeepSeekV41Flash1214Fast = "deepseek/deepseek-v4.1-flash-1214-uncensored-fast"
+
+	// ModelDeepSeekV41Flash1017EXL3 is a deprecated legacy alias seamlessly routed to DeepSeek V4.1 Flash 1214.
+	ModelDeepSeekV41Flash1017EXL3 = "deepseek/deepseek-v4.1-flash-uncensored"
 
 	// ModelQwen435B is the ultra-low-cost 1M-context vision & subagent MoE model.
 	ModelQwen435B = "qwen/qwen4-35b-a3b-uncensored"
