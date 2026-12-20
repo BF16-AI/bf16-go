@@ -43,7 +43,7 @@ const (
 	// ModelGLM53Flash is the 1M-context vision-capable flash model.
 	ModelGLM53Flash = "zai-org/glm-5.3-flash-uncensored"
 
-	// ModelDeepSeekV41Flash is the 1M-context DeepSeek V4.1 Flash 1214 model ($0.24/$0.90).
+	// ModelDeepSeekV41Flash is the 1M-context DeepSeek V4.1 Flash 1214 model ($0.14/$0.55 uncached; $0.045 cached).
 	ModelDeepSeekV41Flash = "deepseek/deepseek-v4.1-flash-uncensored"
 
 	// ModelDeepSeekV41Flash1214 is the explicit 1214 alias for DeepSeek V4.1 Flash.
