@@ -43,6 +43,9 @@ const (
 	// ModelGLM53Flash is the 1M-context vision-capable flash model.
 	ModelGLM53Flash = "zai-org/glm-5.3-flash-uncensored"
 
+	// ModelGLM54 is the 1M-context GLM-5.4 model with text and image input. Its output is slower than ModelGLM53.
+	ModelGLM54 = "zai-org/glm-5.4-uncensored"
+
 	// ModelDeepSeekV41Flash is the 1M-context DeepSeek V4.1 Flash 1214 model ($0.14/$0.55 uncached; $0.045 cached).
 	ModelDeepSeekV41Flash = "deepseek/deepseek-v4.1-flash-uncensored"
 
@@ -103,7 +106,7 @@ func NewClient(apiKey string, opts ...Option) *Client {
 		HTTPClient: &http.Client{
 			Timeout: 120 * time.Second,
 		},
-		UserAgent: "bf16-go/0.1.0",
+		UserAgent: "bf16-go/0.1.2",
 	}
 	for _, opt := range opts {
 		opt(c)
