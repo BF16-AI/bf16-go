@@ -106,7 +106,7 @@ func NewClient(apiKey string, opts ...Option) *Client {
 		HTTPClient: &http.Client{
 			Timeout: 120 * time.Second,
 		},
-		UserAgent: "bf16-go/0.1.2",
+		UserAgent: "bf16-go/0.1.3",
 	}
 	for _, opt := range opts {
 		opt(c)
